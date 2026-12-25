@@ -1,0 +1,2022 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Earn Smart — Learn How to Earn Online</title>
+  <meta name="description" content="A clear, practical guide explaining six legitimate online earning methods, required skills, and step-by-step beginner roadmaps with zero hype." />
+  <style>
+    :root {
+      --bg: #060812;
+      --bg-alt: #080c19;
+      --bg-footer: #050710;
+      --surface: #0d1224;
+      --surface-hover: #111830;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(129, 140, 248, 0.45);
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-subtle: #94a3b8;
+      --text-dim: #64748b;
+      --blue: #2563eb;
+      --blue-light: #60a5fa;
+      --indigo: #818cf8;
+      --violet: #7c3aed;
+      --violet-light: #a78bfa;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, p, ul, ol, dl, dd {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      background: none;
+      border: 0;
+      padding: 0;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible + .checkbox-box {
+      outline: 2px solid var(--indigo);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1152px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .container-narrow {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 40;
+      border-bottom: 1px solid transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .site-header.scrolled,
+    .site-header.menu-open {
+      background: rgba(6, 8, 18, 0.92);
+      border-bottom-color: var(--border);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .header-inner {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      font-size: 1.125rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #fff;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(90deg, var(--blue), var(--violet));
+      color: #fff;
+      font-size: 0.875rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-nav {
+      display: none;
+      min-height: 38px;
+      padding: 8px 16px;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.7);
+      color: var(--text);
+    }
+
+    .mobile-nav {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: rgba(8, 11, 24, 0.98);
+      padding: 12px 24px 24px;
+    }
+
+    .mobile-nav.open {
+      display: block;
+    }
+
+    .mobile-nav a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .mobile-nav a:last-child {
+      border-bottom: 0;
+      margin-top: 16px;
+      color: #fff;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 120px 0 72px;
+      border-bottom: 1px solid var(--border);
+      background:
+        radial-gradient(65% 55% at 16% 12%, rgba(99, 102, 241, 0.24) 0%, rgba(99, 102, 241, 0) 68%),
+        radial-gradient(50% 48% at 88% 22%, rgba(139, 92, 246, 0.22) 0%, rgba(139, 92, 246, 0) 70%),
+        radial-gradient(45% 40% at 52% 92%, rgba(37, 99, 235, 0.14) 0%, rgba(37, 99, 235, 0) 72%);
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #a5b4fc;
+      letter-spacing: 0.01em;
+    }
+
+    .sep {
+      color: var(--text-dim);
+      margin: 0 8px;
+    }
+
+    .hero h1 {
+      margin-top: 16px;
+      font-size: clamp(2.35rem, 5vw, 3.85rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #fff;
+      text-wrap: balance;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, var(--blue-light), #a5b4fc, var(--violet-light));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-lead {
+      margin-top: 20px;
+      max-width: 580px;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .hero-actions {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .link-secondary {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-decoration: underline;
+      text-decoration-color: rgba(148, 163, 184, 0.45);
+      text-underline-offset: 4px;
+      transition: color 0.15s ease, text-decoration-color 0.15s ease;
+    }
+
+    .link-secondary:hover {
+      color: #fff;
+      text-decoration-color: var(--indigo);
+    }
+
+    /* Decorative Hero Graphic Card (pure CSS + SVG, zero external assets) */
+    .hero-visual {
+      position: relative;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background:
+        radial-gradient(80% 70% at 25% 15%, rgba(37, 99, 235, 0.28), transparent 60%),
+        radial-gradient(70% 60% at 85% 85%, rgba(124, 58, 237, 0.30), transparent 65%),
+        linear-gradient(155deg, #0f162e 0%, #090d1c 100%);
+      padding: 28px;
+      overflow: hidden;
+    }
+
+    .hero-visual-title {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #a5b4fc;
+      margin-bottom: 18px;
+    }
+
+    .path-preview-list {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .path-preview-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      background: rgba(6, 8, 18, 0.55);
+      font-size: 0.875rem;
+    }
+
+    .path-preview-item strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .path-preview-item span {
+      font-size: 0.75rem;
+      color: var(--text-subtle);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .metrics-strip {
+      margin-top: 52px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .metrics-strip dt {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-subtle);
+    }
+
+    .metrics-strip dd {
+      margin-top: 6px;
+      font-size: 1.375rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sections */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-methods {
+      background:
+        radial-gradient(55% 45% at 80% 10%, rgba(79, 70, 229, 0.14) 0%, transparent 70%),
+        radial-gradient(45% 45% at 15% 85%, rgba(124, 58, 237, 0.12) 0%, transparent 70%);
+    }
+
+    .section-alt {
+      background: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head h2 {
+      margin-top: 8px;
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: #fff;
+      line-height: 1.15;
+    }
+
+    .section-head p.lead {
+      margin-top: 10px;
+      max-width: 620px;
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    /* Filter tabs */
+    .filter-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 4px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: #0b0f20;
+      align-self: flex-start;
+    }
+
+    .filter-btn {
+      min-height: 38px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-subtle);
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      color: #fff;
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(90deg, var(--blue), var(--violet));
+      color: #fff;
+    }
+
+    /* Method cards */
+    .methods-grid {
+      margin-top: 36px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .method-card {
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: rgba(13, 18, 36, 0.96);
+      padding: 26px;
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .method-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+      background: var(--surface-hover);
+    }
+
+    .method-card[hidden] {
+      display: none;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.24), rgba(124, 58, 237, 0.28));
+      color: #a5b4fc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .card-index {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-meta {
+      margin-top: 18px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-subtle);
+    }
+
+    .card-title {
+      margin-top: 8px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #fff;
+    }
+
+    .card-desc {
+      margin-top: 10px;
+      font-size: 0.875rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .card-block {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .card-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #a5b4fc;
+      letter-spacing: 0.01em;
+    }
+
+    .card-skills {
+      margin-top: 6px;
+      font-size: 0.875rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .steps-list {
+      margin-top: 8px;
+      padding-left: 0;
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .steps-list li {
+      display: flex;
+      gap: 10px;
+      font-size: 0.875rem;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    .step-num {
+      font-weight: 700;
+      color: var(--violet-light);
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.75rem;
+      color: var(--text-subtle);
+    }
+
+    .card-footer strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .btn-text-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #a5b4fc;
+      transition: color 0.15s ease;
+    }
+
+    .btn-text-arrow:hover {
+      color: #fff;
+    }
+
+    /* Quick Path Selector */
+    .selector-grid {
+      display: grid;
+      gap: 24px;
+      margin-top: 28px;
+    }
+
+    .selector-options {
+      display: grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .option-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-align: left;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+
+    .option-btn:hover {
+      border-color: rgba(148, 163, 184, 0.35);
+      color: #fff;
+    }
+
+    .option-btn.active {
+      border-color: rgba(129, 140, 248, 0.75);
+      background: linear-gradient(90deg, rgba(37, 99, 235, 0.22), rgba(124, 58, 237, 0.22));
+      color: #fff;
+    }
+
+    .selector-result {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .selector-result-title {
+      margin-top: 4px;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    /* Beginner Checklist */
+    .progress-wrap {
+      margin-top: 20px;
+      max-width: 440px;
+    }
+
+    .progress-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--text-subtle);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .btn-reset {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-subtle);
+      text-decoration: underline;
+    }
+
+    .btn-reset:hover {
+      color: #fff;
+    }
+
+    .progress-track {
+      margin-top: 8px;
+      height: 6px;
+      width: 100%;
+      border-radius: 999px;
+      background: rgba(30, 41, 59, 0.9);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--blue-light), var(--violet-light));
+      transition: width 0.25s ease;
+    }
+
+    .guide-grid {
+      margin-top: 36px;
+      display: grid;
+      gap: 32px;
+    }
+
+    .guide-step {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .guide-step-meta {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #a5b4fc;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .guide-step h3 {
+      margin-top: 8px;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .guide-step p {
+      margin-top: 8px;
+      font-size: 0.875rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .checklist {
+      margin-top: 16px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .check-label {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-height: 40px;
+      font-size: 0.875rem;
+      line-height: 1.5;
+      cursor: pointer;
+    }
+
+    .check-input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+    }
+
+    .checkbox-box {
+      width: 20px;
+      height: 20px;
+      margin-top: 1px;
+      border-radius: 6px;
+      border: 1px solid rgba(148, 163, 184, 0.55);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #fff;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .check-input:checked + .checkbox-box {
+      border-color: var(--indigo);
+      background: linear-gradient(135deg, var(--blue), var(--violet));
+    }
+
+    .check-input:checked ~ .check-text {
+      color: var(--text-dim);
+      text-decoration: line-through;
+    }
+
+    .check-text {
+      color: var(--text);
+      transition: color 0.15s ease;
+    }
+
+    /* FAQ */
+    .faq-list {
+      margin-top: 36px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item + .faq-item {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 60px;
+      padding: 18px 0;
+      text-align: left;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      transition: color 0.15s ease;
+    }
+
+    .faq-trigger:hover {
+      color: #c7d2fe;
+    }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      color: #a5b4fc;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      padding: 0 32px 20px 0;
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-footer);
+      border-top: 1px solid var(--border);
+      padding: 56px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 36px;
+    }
+
+    .footer-desc {
+      margin-top: 12px;
+      max-width: 300px;
+      font-size: 0.875rem;
+      line-height: 1.6;
+      color: var(--text-subtle);
+    }
+
+    .footer-title {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+      font-size: 0.875rem;
+      color: var(--text-subtle);
+    }
+
+    .footer-links-cols {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    .disclaimer {
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .disclaimer p {
+      margin-top: 8px;
+      max-width: 820px;
+      font-size: 0.75rem;
+      line-height: 1.65;
+      color: var(--text-subtle);
+    }
+
+    .copyright {
+      margin-top: 20px !important;
+      color: var(--text-dim) !important;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(3, 4, 10, 0.82);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .modal-backdrop[hidden] {
+      display: none;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 672px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      background: var(--surface);
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header-left {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .modal-close {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-subtle);
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      color: #fff;
+      border-color: rgba(148, 163, 184, 0.4);
+    }
+
+    .modal-body {
+      margin-top: 20px;
+      display: grid;
+      gap: 20px;
+      font-size: 0.9375rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+    }
+
+    .modal-two-col {
+      display: grid;
+      gap: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .modal-section {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .modal-footer {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive breakpoints */
+    @media (min-width: 640px) {
+      .modal-two-col {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .selector-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .methods-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .btn-nav {
+        display: inline-flex;
+      }
+
+      .menu-toggle {
+        display: none;
+      }
+
+      .metrics-strip {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .section-head {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+
+      .guide-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .guide-step {
+        border-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.2fr 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero {
+        padding: 144px 0 84px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 48px;
+      }
+
+      .guide-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .method-card,
+      .btn-primary,
+      .faq-chevron,
+      .progress-fill {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Earn Smart</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#methods">Methods</a>
+        <a href="#guide">Beginner Guide</a>
+        <a href="#faq">FAQ</a>
+        <a href="#disclaimer">Disclaimer</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#methods" class="btn-primary btn-nav">Explore Paths</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="#methods">Methods</a>
+      <a href="#guide">Beginner Guide</a>
+      <a href="#faq">FAQ</a>
+      <a href="#disclaimer">Disclaimer</a>
+      <a href="#methods" class="btn-primary">Explore Paths</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Independent Guide<span class="sep" aria-hidden="true">&middot;</span>Zero Hype</p>
+            <h1>Learn How to <span class="gradient-text">Earn Online.</span></h1>
+            <p class="hero-lead">
+              Explore six legitimate, skill-based ways to build income on the internet. Every
+              path explains how revenue actually works, which skills matter, and the exact first
+              steps for complete beginners.
+            </p>
+            <div class="hero-actions">
+              <a href="#methods" class="btn-primary">
+                <span>Explore 6 Methods</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#guide" class="link-secondary">Read Beginner Guide</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Overview of the six earning paths">
+            <p class="hero-visual-title">Typical Time to First Dollar</p>
+            <ul class="path-preview-list">
+              <li class="path-preview-item"><strong>01. Freelancing</strong><span>2–8 weeks</span></li>
+              <li class="path-preview-item"><strong>02. YouTube</strong><span>6–12+ months</span></li>
+              <li class="path-preview-item"><strong>03. Affiliate Marketing</strong><span>3–9 months</span></li>
+              <li class="path-preview-item"><strong>04. Digital Products</strong><span>1–4 months</span></li>
+              <li class="path-preview-item"><strong>05. Blogging</strong><span>6–12+ months</span></li>
+              <li class="path-preview-item"><strong>06. AI Skills</strong><span>3–10 weeks</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <dl class="metrics-strip">
+          <div>
+            <dt>Legitimate paths covered</dt>
+            <dd>6 Methods</dd>
+          </div>
+          <div>
+            <dt>Required upfront budget</dt>
+            <dd>$0 to Start</dd>
+          </div>
+          <div>
+            <dt>Learning commitment</dt>
+            <dd>5–15 hrs/wk</dd>
+          </div>
+          <div>
+            <dt>Accounts or signups</dt>
+            <dd>None Needed</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Six Earning Methods -->
+    <section id="methods" class="section section-methods">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Six Legitimate Paths</p>
+            <h2>Real methods built on useful skills</h2>
+            <p class="lead">
+              Filter by how you prefer to work, compare realistic timelines, and open the full
+              beginner guide for any path.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter earning methods">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Methods</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="services">Client Services</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="content">Content &amp; Media</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="assets">Digital Assets</button>
+          </div>
+        </div>
+
+        <div class="methods-grid" id="methods-grid"></div>
+      </div>
+    </section>
+
+    <!-- Quick Path Selector -->
+    <section class="section section-alt">
+      <div class="container-narrow reveal">
+        <p class="eyebrow">Quick Path Selector</p>
+        <h2 style="margin-top:8px;font-size:clamp(1.75rem,3vw,2.2rem);font-weight:800;letter-spacing:-0.025em;color:#fff;">
+          Not sure where to start?
+        </h2>
+        <p style="margin-top:10px;font-size:0.95rem;line-height:1.65;color:var(--text-muted);">
+          Pick your strongest working style and available weekly hours to highlight one practical
+          starting recommendation.
+        </p>
+
+        <div class="selector-grid">
+          <div>
+            <p class="card-label">Natural Strength</p>
+            <div class="selector-options" id="strength-options">
+              <button type="button" class="option-btn active" data-strength="writing">Writing &amp; Teaching</button>
+              <button type="button" class="option-btn" data-strength="visual">Visual &amp; Video</button>
+              <button type="button" class="option-btn" data-strength="technical">Tech &amp; Workflows</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="card-label">Available Weekly Time</p>
+            <div class="selector-options" id="time-options">
+              <button type="button" class="option-btn active" data-time="part_time">5–10 hrs / week</button>
+              <button type="button" class="option-btn" data-time="steady">10–20 hrs / week</button>
+              <button type="button" class="option-btn" data-time="full_focus">20+ hrs / week</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="selector-result">
+          <div>
+            <p style="font-size:0.75rem;color:var(--text-subtle);">
+              Suggested Starting Path<span class="sep" aria-hidden="true">&middot;</span>Typical first dollar: <span id="rec-time">6–12+ months</span>
+            </p>
+            <p class="selector-result-title" id="rec-title">Blogging</p>
+          </div>
+          <button type="button" class="btn-primary" id="rec-open-btn">Open Full Guide</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beginner Guide & Interactive Checklist -->
+    <section id="guide" class="section">
+      <div class="container">
+        <div class="reveal" style="padding-bottom:32px;border-bottom:1px solid var(--border);">
+          <p class="eyebrow">Step-by-Step Beginner Guide</p>
+          <h2 style="margin-top:8px;font-size:clamp(1.75rem,3.2vw,2.35rem);font-weight:800;letter-spacing:-0.025em;color:#fff;">
+            From zero experience to your first paid result
+          </h2>
+          <p style="margin-top:10px;max-width:650px;font-size:0.95rem;line-height:1.65;color:var(--text-muted);">
+            Work through these six phases at your own pace. Checklist progress is saved locally in
+            your browser using localStorage—no account or database required.
+          </p>
+
+          <div class="progress-wrap">
+            <div class="progress-meta">
+              <span id="progress-label">0 of 12 actions completed (0%)</span>
+              <button type="button" class="btn-reset" id="reset-checklist" hidden>Reset checklist</button>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-grid" id="guide-grid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container-narrow">
+        <div class="reveal">
+          <p class="eyebrow">Frequently Asked Questions</p>
+          <h2 style="margin-top:8px;font-size:clamp(1.75rem,3.2vw,2.35rem);font-weight:800;letter-spacing:-0.025em;color:#fff;">
+            Straight answers before you begin
+          </h2>
+          <p style="margin-top:10px;font-size:0.95rem;line-height:1.65;color:var(--text-muted);">
+            Honest answers about costs, realistic timelines, equipment, and spotting online scams.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="disclaimer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand">Earn Smart</a>
+          <p class="footer-desc">
+            A free, static educational guide helping beginners understand real skill-based online
+            earning paths without false promises.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Earning Methods</h3>
+          <ul class="footer-links footer-links-cols" id="footer-method-links"></ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Guide Sections</h3>
+          <ul class="footer-links">
+            <li><a href="#methods">Compare All 6 Methods</a></li>
+            <li><a href="#guide">Step-by-Step Beginner Guide</a></li>
+            <li><a href="#faq">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <h3 class="footer-title">Educational Disclaimer</h3>
+        <p>
+          All information on Earn Smart is provided strictly for general educational and
+          informational purposes. Nothing on this website constitutes financial, legal, tax, or
+          investment advice. Online income depends entirely on individual effort, skill
+          development, market demand, and consistency—no specific earnings or timelines are
+          guaranteed. Always research platforms independently, follow applicable local tax
+          obligations, and stay skeptical of any offer promising fast, effortless, or guaranteed
+          returns. This single-file static website collects no personal data, requires no accounts,
+          and includes no advertising or tracking scripts.
+        </p>
+        <p class="copyright">&copy; <span id="footer-year"></span> Earn Smart. Free static educational resource.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full Guide Modal -->
+  <div class="modal-backdrop" id="guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-header-left">
+          <div class="icon-box" id="modal-icon"></div>
+          <div>
+            <p class="card-meta" style="margin-top:0;" id="modal-meta"></p>
+            <h3 class="card-title" style="margin-top:4px;font-size:1.5rem;" id="modal-title"></h3>
+          </div>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close full guide">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p id="modal-summary"></p>
+
+        <div class="modal-two-col">
+          <div>
+            <h4 class="card-label">How Income Is Earned</h4>
+            <p style="margin-top:8px;font-size:0.875rem;" id="modal-income"></p>
+          </div>
+          <div>
+            <h4 class="card-label">Realistic Timeline</h4>
+            <p style="margin-top:8px;font-size:0.875rem;" id="modal-timeline"></p>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h4 class="card-label">First 3 Beginner Steps</h4>
+          <ol class="steps-list" style="margin-top:12px;" id="modal-steps"></ol>
+        </div>
+
+        <div class="modal-two-col">
+          <div>
+            <h4 class="card-label">Recommended Free Tools</h4>
+            <p style="margin-top:8px;font-size:0.875rem;" id="modal-tools"></p>
+          </div>
+          <div>
+            <h4 class="card-label" style="color:var(--violet-light);">Common Mistake to Avoid</h4>
+            <p style="margin-top:8px;font-size:0.875rem;" id="modal-mistake"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="link-secondary" id="modal-back">Back to all methods</button>
+        <a href="#guide" class="btn-primary" id="modal-roadmap-link">Open Beginner Checklist</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var STORAGE_KEY = 'earn_smart_checklist_v1';
+
+      var ICONS = {
+        freelancing: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path></svg>',
+        youtube: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>',
+        affiliate: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>',
+        digital: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>',
+        blogging: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>',
+        ai: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>'
+      };
+
+      var METHODS = [
+        {
+          id: 'freelancing',
+          number: '01',
+          title: 'Freelancing',
+          category: 'services',
+          categoryLabel: 'Client Services',
+          startupCost: 'Free',
+          timeToFirstDollar: '2–8 weeks',
+          description: 'Offer a practical skill directly to businesses and creators on a project or monthly retainer basis. It is the fastest legitimate path from ability to predictable income.',
+          incomeModel: 'Paid per project, per hour, or monthly client retainer.',
+          skills: ['Writing & editing', 'Graphic design', 'Web development', 'Video editing', 'Client communication'],
+          steps: [
+            'Choose one clear service that solves a concrete problem, such as short-form video editing or landing page copy.',
+            'Build 3 realistic sample projects in a free portfolio using Google Docs, Notion, Canva, or GitHub Pages.',
+            'Send tailored outreach emails to 5–10 small businesses weekly or list a focused offer on established freelance platforms.'
+          ],
+          freeTools: ['Canva Free', 'Google Workspace', 'Notion', 'GitHub Pages', 'Wave Invoicing'],
+          mistake: 'Listing ten unrelated services on one profile. Clients hire specialists who clearly understand one problem.',
+          outcome: 'Beginners often land small $50–$300 test projects in the first two months before raising rates as reviews grow.',
+          icon: 'freelancing'
+        },
+        {
+          id: 'youtube',
+          number: '02',
+          title: 'YouTube',
+          category: 'content',
+          categoryLabel: 'Content & Media',
+          startupCost: 'Low / Free',
+          timeToFirstDollar: '6–12+ months',
+          description: 'Publish helpful tutorials, reviews, educational explainers, or entertainment. Once steady viewership builds, revenue flows from ads, sponsorships, and your own products.',
+          incomeModel: 'Partner Program ad revenue, brand sponsorships, and channel memberships.',
+          skills: ['Clear storytelling', 'Script outlining', 'Basic video editing', 'Thumbnail design', 'Consistency'],
+          steps: [
+            'Pick a narrow topic you genuinely understand and can teach for at least 50 videos.',
+            'Start with your smartphone microphone and natural window light; focus on clear audio over expensive gear.',
+            'Publish one structured video weekly and improve one detail—hook, pacing, or title—after each upload.'
+          ],
+          freeTools: ['DaVinci Resolve', 'CapCut Desktop', 'OBS Studio', 'Audacity', 'YouTube Studio'],
+          mistake: 'Waiting months to buy expensive cameras before recording. Clear audio and helpful structure matter far more.',
+          outcome: 'Growth compounds slowly. Most channels take 6–18 months of steady uploads to reach monetization thresholds.',
+          icon: 'youtube'
+        },
+        {
+          id: 'affiliate-marketing',
+          number: '03',
+          title: 'Affiliate Marketing',
+          category: 'assets',
+          categoryLabel: 'Digital Assets',
+          startupCost: 'Free',
+          timeToFirstDollar: '3–9 months',
+          description: 'Recommend software, books, gear, or tools you genuinely use and earn a commission when readers purchase through your tracking link. Trust drives every sale.',
+          incomeModel: 'Commission percentage or flat referral fee paid per verified sale or signup.',
+          skills: ['Product research', 'Honest comparison writing', 'Audience building', 'Basic SEO', 'Ethical disclosure'],
+          steps: [
+            'Select one focused niche—such as study tools, home office gear, or beginner coding software.',
+            'Publish honest comparison guides, setup walkthroughs, or tutorials based on firsthand use.',
+            'Join reputable brand partner programs directly and clearly disclose affiliate links on every page.'
+          ],
+          freeTools: ['Google Search Console', 'GitHub Pages', 'Substack', 'Medium', 'Bitly Free'],
+          mistake: 'Dropping raw links in comment sections. Readers buy from helpful, transparent guides—never spam links.',
+          outcome: 'Requires steady traffic before commissions appear. Strong comparison guides can earn evergreen referrals over time.',
+          icon: 'affiliate'
+        },
+        {
+          id: 'digital-products',
+          number: '04',
+          title: 'Digital Products',
+          category: 'assets',
+          categoryLabel: 'Digital Assets',
+          startupCost: 'Free',
+          timeToFirstDollar: '1–4 months',
+          description: 'Build a downloadable resource once—a planner, spreadsheet template, design kit, ebook, or practical guide—and sell it repeatedly with zero shipping or inventory.',
+          incomeModel: 'One-time direct purchases or small bundle sales with high profit margins.',
+          skills: ['Problem solving', 'Template or document design', 'Clear writing', 'Basic marketing', 'Customer empathy'],
+          steps: [
+            'Document a repeatable system you already use for studying, budgeting, content planning, or client onboarding.',
+            'Package it cleanly into a focused PDF guide, spreadsheet, or template that saves buyers at least two hours.',
+            'Share short free tips on the topic and link readers to your ready-made resource.'
+          ],
+          freeTools: ['Notion', 'Google Sheets', 'Canva Free', 'Figma Free', 'Gumroad'],
+          mistake: 'Spending six months building a massive course nobody requested. Start with a concise $9–$29 template.',
+          outcome: 'High margin per sale, though volume depends on solving a specific, clear problem for an engaged audience.',
+          icon: 'digital'
+        },
+        {
+          id: 'blogging',
+          number: '05',
+          title: 'Blogging',
+          category: 'content',
+          categoryLabel: 'Content & Media',
+          startupCost: 'Free / Low',
+          timeToFirstDollar: '6–12+ months',
+          description: 'Write clear, search-friendly articles and newsletters answering real questions people look up daily. Over time, readership becomes a durable digital asset.',
+          incomeModel: 'Display advertising, newsletter sponsorships, affiliate referrals, and digital guides.',
+          skills: ['Clear structured writing', 'Search intent research', 'Fact checking', 'Formatting', 'Long-term patience'],
+          steps: [
+            'Pick a subject where you can write firsthand tutorials, checklists, or beginner explanations.',
+            'Start free on GitHub Pages, Hashnode, or Substack; buy a custom domain only after publishing 20 solid posts.',
+            'Answer one specific question per post with short paragraphs, clear headings, and practical examples.'
+          ],
+          freeTools: ['GitHub Pages', 'Google Search Console', 'Substack', 'Hemingway Editor', 'Keyword Planner'],
+          mistake: 'Publishing generic summaries found everywhere else. Firsthand steps and honest trade-offs win readers.',
+          outcome: 'Blogging compounds slowly. Consistent writers generally see meaningful search traffic after 6–12 months.',
+          icon: 'blogging'
+        },
+        {
+          id: 'ai-skills',
+          number: '06',
+          title: 'AI Skills',
+          category: 'services',
+          categoryLabel: 'Client Services',
+          startupCost: 'Free',
+          timeToFirstDollar: '3–10 weeks',
+          description: 'Combine human judgment with modern AI tools to streamline business workflows, organize research, repurpose content, or build no-code automations for real clients.',
+          incomeModel: 'Consulting retainers, workflow setup projects, content repurposing, and team training.',
+          skills: ['Structured prompting', 'Workflow mapping', 'Fact verification', 'No-code automation', 'Quality control'],
+          steps: [
+            'Focus on practical business workflows—like turning podcasts into clean newsletters or organizing FAQ libraries.',
+            'Document 2–3 before-and-after examples showing how much manual repetition your workflow removes.',
+            'Offer a small, clearly scoped setup project with human review and accuracy checks built in.'
+          ],
+          freeTools: ['Make Free Tier', 'Notion', 'Google Sheets', 'Zapier Free Tier', 'Docs & Slides'],
+          mistake: 'Delivering raw, unedited AI copy. Clients pay for judgment, accuracy, privacy care, and finished quality.',
+          outcome: 'Strong near-term demand when paired with a core skill such as writing, operations, research, or design.',
+          icon: 'ai'
+        }
+      ];
+
+      var GUIDE_STEPS = [
+        {
+          num: '01',
+          timeframe: 'Week 1',
+          title: 'Commit to one path for 90 days',
+          desc: 'Jumping between five ideas every week stalls progress. Pick one method that matches your strengths and weekly hours.',
+          items: [
+            { id: 'c1-1', label: 'Choose one earning method from the 6 paths above' },
+            { id: 'c1-2', label: 'Block 5–10 focused hours on your weekly calendar' }
+          ]
+        },
+        {
+          num: '02',
+          timeframe: 'Weeks 2–3',
+          title: 'Learn just enough to build a sample',
+          desc: 'Avoid endless tutorial loops. Study the basics with free guides, then immediately practice on one real exercise.',
+          items: [
+            { id: 'c2-1', label: 'Finish one practical mini-project using free tools' },
+            { id: 'c2-2', label: 'Save your workflow notes into a repeatable checklist' }
+          ]
+        },
+        {
+          num: '03',
+          timeframe: 'Week 4',
+          title: 'Create 3 proof-of-work pieces',
+          desc: 'Clients and audiences trust visible results more than resumes. Publish three clean examples showing what you can deliver.',
+          items: [
+            { id: 'c3-1', label: 'Publish 3 portfolio samples, videos, posts, or templates' },
+            { id: 'c3-2', label: 'Write a short summary of the problem each piece solves' }
+          ]
+        },
+        {
+          num: '04',
+          timeframe: 'Month 2',
+          title: 'Put your work in front of real people',
+          desc: 'Distribution turns skill into income. Send thoughtful client outreach or publish helpful guides consistently each week.',
+          items: [
+            { id: 'c4-1', label: 'Share your work or contact 10+ relevant people' },
+            { id: 'c4-2', label: 'Collect honest feedback on clarity and usefulness' }
+          ]
+        },
+        {
+          num: '05',
+          timeframe: 'Month 3',
+          title: 'Earn your first dollar and refine',
+          desc: 'Your first $20 template sale or $100 project validates real demand. Deliver thoroughly and refine what worked best.',
+          items: [
+            { id: 'c5-1', label: 'Track hours spent versus outcome on each project' },
+            { id: 'c5-2', label: 'Save a brief testimonial or reader question for next steps' }
+          ]
+        },
+        {
+          num: '06',
+          timeframe: 'Months 4–6+',
+          title: 'Compound trust into durable income',
+          desc: 'Once one path works, improve quality, document repeatable steps, and optionally layer a complementary digital asset.',
+          items: [
+            { id: 'c6-1', label: 'Raise rates or publish higher-value evergreen resources' },
+            { id: 'c6-2', label: 'Keep clean income records and plan for local taxes' }
+          ]
+        }
+      ];
+
+      var FAQS = [
+        {
+          q: 'Do I need money to start earning online?',
+          a: 'No. Every method listed on Earn Smart can be started for $0 using free tools like Google Docs, Canva, DaVinci Resolve, Notion, and GitHub Pages. Upgrade software or gear only after your project shows real traction.'
+        },
+        {
+          q: 'How long does it realistically take to make my first income?',
+          a: 'Client service paths like freelancing and AI workflow setup can produce paid work within 2 to 10 weeks. Audience-based paths like YouTube, blogging, and affiliate marketing typically take 6 to 12+ months of consistent publishing.'
+        },
+        {
+          q: 'Which earning method is best for a complete beginner?',
+          a: 'For the fastest feedback and paid results, start with freelancing using one focused skill. If you prefer building long-term assets quietly behind the scenes, begin with digital templates or a focused blog.'
+        },
+        {
+          q: 'How can I spot online earning scams immediately?',
+          a: 'Be skeptical of guaranteed daily passive income, upfront fees to unlock tasks, countdown pressure, or promises of fast money without real skills or customers. Legitimate income always solves a real problem for someone else.'
+        },
+        {
+          q: 'Can students or full-time workers do this part-time?',
+          a: 'Yes. Five to ten focused hours per week is enough to build steady momentum on one chosen path. Protecting a consistent schedule beats occasional marathon sessions.'
+        },
+        {
+          q: 'Do I need a degree or expensive equipment?',
+          a: 'Rarely. Clients and readers care about reliability, clear communication, and visible proof of your work. A dependable internet connection and a basic laptop or smartphone are enough to begin.'
+        },
+        {
+          q: 'Where is my checklist progress stored?',
+          a: 'Only inside your own browser using localStorage. This file has no server, database, login, analytics, or advertising scripts.'
+        }
+      ];
+
+      function el(tag, className, text) {
+        var node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined && text !== null) node.textContent = text;
+        return node;
+      }
+
+      function loadChecklist() {
+        try {
+          var raw = window.localStorage.getItem(STORAGE_KEY);
+          return raw ? JSON.parse(raw) : {};
+        } catch (err) {
+          return {};
+        }
+      }
+
+      function saveChecklist(state) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          // Ignore storage restrictions in private browsing modes
+        }
+      }
+
+      // Header scroll & mobile nav
+      var header = document.getElementById('site-header');
+      var menuToggle = document.getElementById('menu-toggle');
+      var mobileNav = document.getElementById('mobile-nav');
+
+      function updateHeaderScroll() {
+        if (window.scrollY > 24) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }
+      window.addEventListener('scroll', updateHeaderScroll, { passive: true });
+      updateHeaderScroll();
+
+      menuToggle.addEventListener('click', function () {
+        var isOpen = mobileNav.classList.toggle('open');
+        header.classList.toggle('menu-open', isOpen);
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileNav.classList.remove('open');
+          header.classList.remove('menu-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Render method cards & footer links
+      var methodsGrid = document.getElementById('methods-grid');
+      var footerMethodLinks = document.getElementById('footer-method-links');
+
+      METHODS.forEach(function (m) {
+        var card = el('article', 'method-card');
+        card.id = m.id;
+        card.setAttribute('data-category', m.category);
+
+        var top = el('div', 'card-top');
+        var iconBox = el('div', 'icon-box');
+        iconBox.innerHTML = ICONS[m.icon] || '';
+        top.appendChild(iconBox);
+        top.appendChild(el('span', 'card-index', m.number));
+        card.appendChild(top);
+
+        var meta = el('p', 'card-meta');
+        meta.textContent = m.categoryLabel + ' \u00B7 ' + m.timeToFirstDollar;
+        card.appendChild(meta);
+
+        card.appendChild(el('h3', 'card-title', m.title));
+        card.appendChild(el('p', 'card-desc', m.description));
+
+        var skillsBlock = el('div', 'card-block');
+        skillsBlock.appendChild(el('h4', 'card-label', 'Skills Required'));
+        skillsBlock.appendChild(el('p', 'card-skills', m.skills.join(' \u00B7 ')));
+        card.appendChild(skillsBlock);
+
+        var stepsBlock = el('div', 'card-block');
+        stepsBlock.appendChild(el('h4', 'card-label', 'Beginner Steps'));
+        var ol = el('ol', 'steps-list');
+        m.steps.forEach(function (step, idx) {
+          var li = el('li');
+          li.appendChild(el('span', 'step-num', (idx + 1) + '.'));
+          li.appendChild(el('span', '', step));
+          ol.appendChild(li);
+        });
+        stepsBlock.appendChild(ol);
+        card.appendChild(stepsBlock);
+
+        var footer = el('div', 'card-footer');
+        var cost = el('span', '', 'Cost: ');
+        cost.appendChild(el('strong', '', m.startupCost));
+        footer.appendChild(cost);
+
+        var openBtn = el('button', 'btn-text-arrow');
+        openBtn.type = 'button';
+        openBtn.setAttribute('data-open-method', m.id);
+        openBtn.textContent = 'Read full guide \u2192';
+        openBtn.addEventListener('click', function () {
+          openModal(m);
+        });
+        footer.appendChild(openBtn);
+        card.appendChild(footer);
+
+        methodsGrid.appendChild(card);
+
+        var liLink = el('li');
+        var aLink = el('a', '', m.title);
+        aLink.href = '#' + m.id;
+        aLink.addEventListener('click', function () {
+          applyFilter('all');
+        });
+        liLink.appendChild(aLink);
+        footerMethodLinks.appendChild(liLink);
+      });
+
+      // Category filtering
+      var filterButtons = document.querySelectorAll('.filter-btn');
+
+      function applyFilter(category) {
+        filterButtons.forEach(function (btn) {
+          var active = btn.getAttribute('data-filter') === category;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+
+        methodsGrid.querySelectorAll('.method-card').forEach(function (card) {
+          var match = category === 'all' || card.getAttribute('data-category') === category;
+          card.hidden = !match;
+        });
+      }
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyFilter(btn.getAttribute('data-filter'));
+        });
+      });
+
+      // Quick Path Selector
+      var selectedStrength = 'writing';
+      var selectedTime = 'part_time';
+      var recTitle = document.getElementById('rec-title');
+      var recTime = document.getElementById('rec-time');
+      var recOpenBtn = document.getElementById('rec-open-btn');
+
+      function getRecommendation() {
+        var targetId = 'freelancing';
+        if (selectedStrength === 'technical' && selectedTime !== 'part_time') {
+          targetId = 'ai-skills';
+        } else if (selectedStrength === 'technical') {
+          targetId = 'freelancing';
+        } else if (selectedStrength === 'visual' && selectedTime === 'part_time') {
+          targetId = 'digital-products';
+        } else if (selectedStrength === 'visual') {
+          targetId = 'youtube';
+        } else if (selectedStrength === 'writing' && selectedTime === 'part_time') {
+          targetId = 'blogging';
+        } else if (selectedStrength === 'writing' && selectedTime === 'steady') {
+          targetId = 'affiliate-marketing';
+        }
+        return METHODS.find(function (m) { return m.id === targetId; }) || METHODS[0];
+      }
+
+      function renderRecommendation() {
+        var method = getRecommendation();
+        recTitle.textContent = method.title;
+        recTime.textContent = method.timeToFirstDollar;
+      }
+
+      document.querySelectorAll('[data-strength]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedStrength = btn.getAttribute('data-strength');
+          document.querySelectorAll('[data-strength]').forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+          });
+          renderRecommendation();
+        });
+      });
+
+      document.querySelectorAll('[data-time]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectedTime = btn.getAttribute('data-time');
+          document.querySelectorAll('[data-time]').forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+          });
+          renderRecommendation();
+        });
+      });
+
+      recOpenBtn.addEventListener('click', function () {
+        openModal(getRecommendation());
+      });
+
+      renderRecommendation();
+
+      // Modal logic
+      var modal = document.getElementById('guide-modal');
+      var modalDialog = document.getElementById('modal-dialog');
+      var modalClose = document.getElementById('modal-close');
+      var modalBack = document.getElementById('modal-back');
+      var modalRoadmapLink = document.getElementById('modal-roadmap-link');
+      var lastFocused = null;
+
+      function openModal(method) {
+        lastFocused = document.activeElement;
+        document.getElementById('modal-icon').innerHTML = ICONS[method.icon] || '';
+        document.getElementById('modal-meta').textContent =
+          method.number + ' \u00B7 ' + method.categoryLabel + ' \u00B7 Startup cost: ' + method.startupCost;
+        document.getElementById('modal-title').textContent = method.title;
+        document.getElementById('modal-summary').textContent = method.description;
+        document.getElementById('modal-income').textContent = method.incomeModel;
+        document.getElementById('modal-timeline').textContent =
+          method.timeToFirstDollar + ' \u2014 ' + method.outcome;
+        document.getElementById('modal-tools').textContent = method.freeTools.join(' \u00B7 ');
+        document.getElementById('modal-mistake').textContent = method.mistake;
+
+        var modalSteps = document.getElementById('modal-steps');
+        modalSteps.innerHTML = '';
+        method.steps.forEach(function (step, idx) {
+          var li = el('li');
+          li.appendChild(el('span', 'step-num', (idx + 1) + '.'));
+          li.appendChild(el('span', '', step));
+          modalSteps.appendChild(li);
+        });
+
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        modalClose.focus();
+      }
+
+      function closeModal() {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        if (lastFocused && typeof lastFocused.focus === 'function') {
+          lastFocused.focus();
+        }
+      }
+
+      modalClose.addEventListener('click', closeModal);
+      modalBack.addEventListener('click', closeModal);
+      modalRoadmapLink.addEventListener('click', closeModal);
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeModal();
+      });
+      modalDialog.addEventListener('click', function (e) {
+        e.stopPropagation();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) closeModal();
+      });
+
+      // Interactive Beginner Checklist (localStorage)
+      var guideGrid = document.getElementById('guide-grid');
+      var progressLabel = document.getElementById('progress-label');
+      var progressFill = document.getElementById('progress-fill');
+      var resetBtn = document.getElementById('reset-checklist');
+      var checklistState = loadChecklist();
+      var totalItems = 0;
+
+      function updateProgress() {
+        var done = 0;
+        GUIDE_STEPS.forEach(function (step) {
+          step.items.forEach(function (item) {
+            if (checklistState[item.id]) done += 1;
+          });
+        });
+        var pct = totalItems > 0 ? Math.round((done / totalItems) * 100) : 0;
+        progressLabel.textContent = done + ' of ' + totalItems + ' actions completed (' + pct + '%)';
+        progressFill.style.width = pct + '%';
+        resetBtn.hidden = done === 0;
+      }
+
+      GUIDE_STEPS.forEach(function (step) {
+        var box = el('div', 'guide-step');
+        box.appendChild(el('p', 'guide-step-meta', 'Step ' + step.num + ' \u00B7 ' + step.timeframe));
+        box.appendChild(el('h3', '', step.title));
+        box.appendChild(el('p', '', step.desc));
+
+        var ul = el('ul', 'checklist');
+        step.items.forEach(function (item) {
+          totalItems += 1;
+          var li = el('li');
+          var label = el('label', 'check-label');
+
+          var input = document.createElement('input');
+          input.type = 'checkbox';
+          input.className = 'check-input';
+          input.checked = Boolean(checklistState[item.id]);
+          input.addEventListener('change', function () {
+            checklistState[item.id] = input.checked;
+            saveChecklist(checklistState);
+            updateProgress();
+          });
+
+          var visualBox = el('span', 'checkbox-box');
+          visualBox.setAttribute('aria-hidden', 'true');
+          visualBox.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+          label.appendChild(input);
+          label.appendChild(visualBox);
+          label.appendChild(el('span', 'check-text', item.label));
+          li.appendChild(label);
+          ul.appendChild(li);
+        });
+
+        box.appendChild(ul);
+        guideGrid.appendChild(box);
+      });
+
+      resetBtn.addEventListener('click', function () {
+        checklistState = {};
+        saveChecklist(checklistState);
+        guideGrid.querySelectorAll('.check-input').forEach(function (cb) {
+          cb.checked = false;
+        });
+        updateProgress();
+      });
+
+      updateProgress();
+
+      // FAQ Accordion
+      var faqList = document.getElementById('faq-list');
+      FAQS.forEach(function (faq, idx) {
+        var item = el('div', 'faq-item');
+        var btn = el('button', 'faq-trigger');
+        btn.type = 'button';
+        btn.setAttribute('aria-expanded', idx === 0 ? 'true' : 'false');
+        var panelId = 'faq-panel-' + idx;
+        btn.setAttribute('aria-controls', panelId);
+
+        btn.appendChild(el('span', '', faq.q));
+        var chevron = document.createElement('span');
+        chevron.innerHTML = '<svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+        btn.appendChild(chevron.firstChild);
+
+        var panel = el('div', 'faq-panel', faq.a);
+        panel.id = panelId;
+        panel.hidden = idx !== 0;
+
+        btn.addEventListener('click', function () {
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          panel.hidden = expanded;
+        });
+
+        item.appendChild(btn);
+        item.appendChild(panel);
+        faqList.appendChild(item);
+      });
+
+      // Scroll reveal (safe fallback if IntersectionObserver is unavailable)
+      var revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        revealEls.forEach(function (node) { observer.observe(node); });
+      } else {
+        revealEls.forEach(function (node) { node.classList.add('visible'); });
+      }
+
+      // Dynamic copyright year
+      document.getElementById('footer-year').textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>
