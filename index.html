@@ -1087,6 +1087,37 @@
         transition: none;
       }
     }
+  
+    /* Explore earning opportunities CTA */
+    .explore-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border: 1px solid rgba(129, 140, 248, 0.55);
+      border-radius: var(--radius-sm);
+      background: linear-gradient(90deg, #2563eb, #7c3aed);
+      color: #fff;
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 8px 24px rgba(37, 99, 235, 0.2);
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .explore-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .explore-btn:focus-visible {
+      outline: 2px solid var(--indigo);
+      outline-offset: 3px;
+    }
+
   </style>
 </head>
 <body>
@@ -1151,6 +1182,12 @@
                 </svg>
               </a>
               <a href="#guide" class="link-secondary">Read Beginner Guide</a>
+              <a href="https://asiafilm.org/4/8ac846a99332114645aa2c02e0a7d348"
+                 target="_blank"
+                 rel="nofollow sponsored noopener"
+                 class="explore-btn">
+                Explore Earning Opportunities →
+              </a>
             </div>
           </div>
 
@@ -2019,12 +2056,5 @@
       document.getElementById('footer-year').textContent = String(new Date().getFullYear());
     })();
   </script>
-<a href="https://asiafilm.org/4/8ac846a99332114645aa2c02e0a7d348"
-   target="_blank"
-   rel="nofollow sponsored noopener"
-   class="explore-btn">
-   Explore Earning Opportunities →
-</a>
-
 </body>
 </html>
