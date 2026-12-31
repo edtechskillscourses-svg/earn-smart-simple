@@ -1134,6 +1134,69 @@
       width: 100%;
     }
 
+
+    /* Adsterra display ad placements */
+    .ad-placement {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin: 24px auto;
+      padding: 12px;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    .ad-placement-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-width: 100%;
+      overflow: hidden;
+    }
+    .ad-responsive-wide,
+    .ad-responsive-mid,
+    .ad-responsive-mobile,
+    .ad-desktop-tall {
+      display: none;
+    }
+    .ad-728-slot { min-height: 114px; }
+    .ad-468-slot { min-height: 84px; }
+    .ad-320-slot { min-height: 74px; }
+    .ad-300-slot { min-height: 274px; }
+    .ad-160-slot { min-height: 624px; }
+    .ad-160x300-slot { min-height: 324px; }
+    .ad-side-by-side {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .ad-label {
+      width: 100%;
+      margin: 0 0 8px;
+      color: var(--text-subtle);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    @media (min-width: 1100px) {
+      .ad-responsive-wide { display: flex; }
+      .ad-desktop-tall { display: flex; }
+    }
+    @media (min-width: 768px) and (max-width: 1099px) {
+      .ad-responsive-mid { display: flex; }
+    }
+    @media (max-width: 767px) {
+      .ad-responsive-mobile { display: flex; }
+      .ad-side-by-side { gap: 12px; }
+    }
+    .ad-placement iframe {
+      max-width: 100%;
+      border: 0;
+    }
+
 </style>
 </head>
 <body>
@@ -1252,6 +1315,62 @@
       </div>
     </section>
 
+
+    <!-- Adsterra responsive display banner: one size per screen width -->
+    <section class="ad-placement ad-responsive-wide ad-728-slot" aria-label="Advertisement">
+      <div class="ad-placement-inner">
+        <div>
+          <p class="ad-label">Advertisement</p>
+          <script>
+            atOptions = {
+              'key' : 'b1a650bd3b0e1d0a8a79ba9bc9a23370',
+              'format' : 'iframe',
+              'height' : 90,
+              'width' : 728,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/b1a650bd3b0e1d0a8a79ba9bc9a23370"></script>
+        </div>
+      </div>
+    </section>
+
+    <section class="ad-placement ad-responsive-mid ad-468-slot" aria-label="Advertisement">
+      <div class="ad-placement-inner">
+        <div>
+          <p class="ad-label">Advertisement</p>
+          <script>
+            atOptions = {
+              'key' : '1c56dde556c42fc57c8160242ac31678',
+              'format' : 'iframe',
+              'height' : 60,
+              'width' : 468,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/1c56dde556c42fc57c8160242ac31678"></script>
+        </div>
+      </div>
+    </section>
+
+    <section class="ad-placement ad-responsive-mobile ad-320-slot" aria-label="Advertisement">
+      <div class="ad-placement-inner">
+        <div>
+          <p class="ad-label">Advertisement</p>
+          <script>
+            atOptions = {
+              'key' : '553b7bd3cf7b8ed71c3fd292def46b80',
+              'format' : 'iframe',
+              'height' : 50,
+              'width' : 320,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/553b7bd3cf7b8ed71c3fd292def46b80"></script>
+        </div>
+      </div>
+    </section>
+
     <!-- Six Earning Methods -->
     <section id="methods" class="section section-methods">
       <div class="container">
@@ -1274,6 +1393,26 @@
         </div>
 
         <div class="methods-grid" id="methods-grid"></div>
+      </div>
+    </section>
+
+
+    <!-- Adsterra 300x250 banner -->
+    <section class="ad-placement ad-300-slot" aria-label="Advertisement">
+      <div class="ad-placement-inner">
+        <div>
+          <p class="ad-label">Advertisement</p>
+          <script>
+            atOptions = {
+              'key' : 'd80b3fdc40f636295d795ff9baf9eeb8',
+              'format' : 'iframe',
+              'height' : 250,
+              'width' : 300,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bauval.org/22/d80b3fdc40f636295d795ff9baf9eeb8"></script>
+        </div>
       </div>
     </section>
 
@@ -1349,6 +1488,43 @@
       </div>
     </section>
 
+
+    <!-- Adsterra vertical banners -->
+    <section class="ad-placement ad-desktop-tall" aria-label="Advertisement">
+      <div class="ad-side-by-side">
+        <div class="ad-placement-inner ad-160-slot">
+          <div>
+            <p class="ad-label">Advertisement</p>
+            <script>
+              atOptions = {
+                'key' : '604bd4ee101a50afff457cc403999c04',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://bauval.org/22/604bd4ee101a50afff457cc403999c04"></script>
+          </div>
+        </div>
+        <div class="ad-placement-inner ad-160x300-slot">
+          <div>
+            <p class="ad-label">Advertisement</p>
+            <script>
+              atOptions = {
+                'key' : '96fd6f169593ff32116acb8d3e2bb242',
+                'format' : 'iframe',
+                'height' : 300,
+                'width' : 160,
+                'params' : {}
+              };
+            </script>
+            <script data-cfasync="false" src="https://bauval.org/22/96fd6f169593ff32116acb8d3e2bb242"></script>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section id="faq" class="section section-alt">
       <div class="container-narrow">
@@ -1404,7 +1580,7 @@
           guaranteed. Always research platforms independently, follow applicable local tax
           obligations, and stay skeptical of any offer promising fast, effortless, or guaranteed
           returns. This single-file static website collects no personal data, requires no accounts,
-          and includes no advertising or tracking scripts.
+          and may display third-party advertisements. Advertising providers may use cookies or similar technologies under their own policies.
         </p>
         <p class="copyright">&copy; <span id="footer-year"></span> Earn Smart. Free static educational resource.</p>
       </div>
